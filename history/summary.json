@@ -4,18 +4,20 @@
     "url": "https://falles.app",
     "icon": "https://falles.app/favicon.png",
     "slug": "landing-page",
-    "status": "down",
+    "status": "up",
     "uptime": "99.99%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.63%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
-    "time": 360,
-    "timeDay": 1731,
-    "timeWeek": 626,
-    "timeMonth": 340,
+    "time": 359,
+    "timeDay": 1189,
+    "timeWeek": 569,
+    "timeMonth": 332,
     "timeYear": 335,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-20": 5
+    }
   },
   {
     "name": "API",
